@@ -1,5 +1,6 @@
 streamlit>=1.36
 streamlit-image-coordinates>=0.1.9
+streamlit-image-coordinates==0.4.1
 pillow>=10.0
 numpy
 pandas
